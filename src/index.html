@@ -12,12 +12,15 @@
 <meta property="og:description" content="{{seo.descricao_compartilhar}}">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://vitrineestudio.com.br/share.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Vitrine Estúdio">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/schibsted-grotesk-v7.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/v9.css?v=14">
+<link rel="stylesheet" href="css/v9.css?v=15">
 <script>document.documentElement.classList.add('js')</script>
+<!-- dados-google -->
 </head>
 <body>
 <a class="skip" href="#topo">Pular para o conteúdo</a>
@@ -30,6 +33,7 @@
     <a href="#como">Como funciona</a>
     <a href="#precos">Serviços</a>
     <a href="#perguntas">Perguntas</a>
+    <a href="/blog/">Dicas</a>
   </nav>
   <a class="btn btn--primary btn--small" href="#pedido">Pedir prévia</a>
 </header>
@@ -38,6 +42,7 @@
   <!-- Abertura: o site de um cliente real exposto como num showroom, com uma luz e o piso que reflete -->
   <section class="hero" aria-labelledby="hero-h">
     <div class="hero__copy">
+      <p class="hero__kicker">Criação de sites profissionais para empresas</p>
       <h1 id="hero-h" class="hero__title">{{inicio.titulo}}</h1>
       <p class="hero__lead">{{inicio.texto}}</p>
       <div class="hero__actions">
@@ -140,6 +145,7 @@
     <ul class="offer__list">
 {{#each servicos.itens}}      <li class="price" data-reveal><h3 class="price__value">{{nome}}</h3><p>{{texto}}</p><a class="price__go" href="#pedido">Pedir minha prévia <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
 {{/each}}    </ul>
+    <p class="offer__more">Saiba mais: <a href="/servicos/criacao-de-sites/">criação de sites</a> · <a href="/servicos/otimizacao-de-sites/">otimização de sites</a> · <a href="/servicos/manutencao-de-sites/">manutenção de sites</a> · <a href="/servicos/site-para-estetica-automotiva/">site para estética automotiva</a></p>
     <div class="rules">
       <h3 class="rules__title">{{padrao.titulo}}: {{padrao.complemento}}</h3>
       <ul class="rules__list">
@@ -260,6 +266,9 @@
 <footer class="foot">
   <a class="foot__big" href="#pedido">{{rodape.titulo}} <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   <p class="foot__lead">{{rodape.texto}}</p>
+  <nav class="foot__nav" aria-label="Serviços e dicas">
+    <!-- links-paginas -->
+  </nav>
   <div class="foot__row">
     <span><b>Vitrine Estúdio</b> · {{rodape.frase}}<br>Atendo todo o Brasil · <a href="mailto:{{orcamento.email}}">{{orcamento.email}}</a></span>
     <span>© 2026 Vitrine Estúdio · <a href="privacidade.html">Privacidade</a> · <a href="credits.html">Créditos das fotos</a></span>

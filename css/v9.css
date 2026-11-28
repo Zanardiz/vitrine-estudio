@@ -374,3 +374,12 @@ main, .foot { position: relative; z-index: 1; }
   .stage__set { transition: none; }
   .plate.is-lit::after, .feature.is-lit::after, .exhibit.is-lit .phone::after { animation: none; }
 }
+
+/* SEO: rótulo acima do título, links para as páginas de serviço e o mapa de páginas no rodapé */
+.hero__kicker { font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin-bottom: -10px; }
+.offer__more { margin-top: 28px; font-size: 15px; color: var(--ink-3); }
+.offer__more a { color: var(--ink-2); }
+.offer__more a:hover { color: var(--ink); }
+.foot__nav { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 44px; font-size: 15px; }
+.foot__nav a { color: var(--ink-2); text-decoration: none; }
+.foot__nav a:hover { color: var(--ink); text-decoration: underline; }

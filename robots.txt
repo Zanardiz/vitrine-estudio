@@ -1,3 +1,5 @@
 User-agent: *
 Disallow: /previas/
 Disallow: /admin/
+
+Sitemap: https://vitrineestudio.com.br/sitemap.xml

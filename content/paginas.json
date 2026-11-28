@@ -1,0 +1,272 @@
+{
+  "atualizado": "2026-11-28",
+  "servicos": [
+    {
+      "slug": "servicos/criacao-de-sites",
+      "nome": "Criação de sites",
+      "titulo": "Criação de Sites Profissionais para Empresas | Vitrine Estúdio",
+      "descricao": "Criação de site profissional para empresas de todo o Brasil: rápido no celular, pronto para o Google e com botão de WhatsApp. Veja a prévia grátis antes de pagar.",
+      "rotulo": "Serviço",
+      "h1": "Criação de sites profissionais para empresas",
+      "intro": "Um site feito do zero com a cara da sua empresa, que abre rápido no celular e aparece no Google. E você vê o site pronto antes de pagar qualquer coisa.",
+      "secoes": [
+        {
+          "titulo": "O que vem no seu site",
+          "paragrafos": ["Cada site é montado para a empresa, não tirado de um tema pronto com o seu logo. Todos seguem o mesmo padrão:"],
+          "lista": [
+            "Uma página só ou várias, do tamanho que o seu negócio pede.",
+            "Os seus serviços, as suas fotos, o seu bairro e os seus horários.",
+            "Botão de WhatsApp fixo no canto da tela e formulário de contato.",
+            "Nota 90 ou mais no teste de velocidade do Google, no celular.",
+            "Título, descrição e os dados da empresa no formato que o Google lê.",
+            "Um painel simples para você trocar textos, serviços e perguntas.",
+            "O seu endereço próprio, como suaempresa.com.br, ligado ao site."
+          ]
+        },
+        {
+          "titulo": "Como funciona a prévia",
+          "paragrafos": [
+            "Primeiro eu olho o que você já tem: o site atual, o Instagram ou a página da empresa no Google. Depois monto o site novo com os seus textos e fotos, num link só seu, que ainda não aparece para ninguém.",
+            "Você compara o antes e o depois, com as notas de velocidade dos dois. Gostou, eu mando o valor fechado e publico. Não gostou, não paga nada, e eu apago a prévia em 30 dias."
+          ]
+        },
+        {
+          "titulo": "Quanto custa e quanto tempo leva",
+          "paragrafos": [
+            "Depende do tamanho do site e do que ele precisa ter. Por isso o valor fechado vem depois da prévia, junto com o prazo, antes de qualquer trabalho pago começar.",
+            "Para site novo, eu indico hospedagem sem mensalidade. Fica só o custo do endereço: um .com.br custa cerca de R$ 40 por ano no Registro.br."
+          ]
+        },
+        {
+          "titulo": "Um exemplo no ar",
+          "paragrafos": ["O site da Macedo's Auto Detail, estética automotiva em Caxias do Sul, tem a vitrine dos 12 serviços, o antes e depois do farol, as fotos da oficina e o pedido de orçamento direto no WhatsApp."],
+          "link": { "texto": "Abrir o site da Macedo's", "href": "https://macedos-auto-detail.pages.dev" }
+        }
+      ],
+      "perguntas": [
+        { "pergunta": "Faz site de uma página só?", "resposta": "Sim. Para muita empresa, uma página bem-feita resolve: serviços, fotos, perguntas e contato. Se o negócio crescer, o site ganha páginas depois." },
+        { "pergunta": "E se eu ainda não tenho site?", "resposta": "Eu monto a prévia com o que está no seu Instagram ou na sua página do Google: fotos, serviços e horários." },
+        { "pergunta": "Você faz site em WordPress?", "resposta": "Sim. Faço temas de WordPress do zero e também sites em HTML, que costumam ser mais rápidos e não precisam de hospedagem paga." },
+        { "pergunta": "Atende fora do Rio Grande do Sul?", "resposta": "Sim. Atendo empresas de qualquer tamanho, em todo o Brasil. Tudo é feito a distância, por WhatsApp e e-mail." }
+      ]
+    },
+    {
+      "slug": "servicos/otimizacao-de-sites",
+      "nome": "Otimização de sites",
+      "titulo": "Otimização de Site: Mais Rápido e no Google | Vitrine Estúdio",
+      "descricao": "Seu site demora para abrir ou não aparece no Google? Eu deixo o site que você já tem mais rápido no celular e pronto para as buscas, sem trocar a hospedagem.",
+      "rotulo": "Serviço",
+      "h1": "Otimização de sites: mais rápido no celular e no Google",
+      "intro": "Você já tem site, mas ele demora para abrir, fica estranho no celular ou não aparece quando alguém procura pelo seu serviço. Eu arrumo o site que você já tem, na hospedagem que você já usa.",
+      "secoes": [
+        {
+          "titulo": "O que eu arrumo",
+          "lista": [
+            "Fotos pesadas, que são a causa mais comum de site lento.",
+            "Plugins, scripts e fontes que atrasam a abertura da página.",
+            "Texto pequeno, botões apertados e partes que saem da tela no celular.",
+            "Título e descrição de cada página, com as palavras que o seu cliente digita.",
+            "Mapa do site, cadastro no Google Search Console e os dados da empresa no formato que o Google lê.",
+            "Botão de WhatsApp fixo, para o contato sair em um toque."
+          ]
+        },
+        {
+          "titulo": "Antes e depois com nota",
+          "paragrafos": [
+            "Eu meço o site no teste gratuito do Google (PageSpeed), na versão de celular, antes de mexer. Depois mostro a mesma medição com o site arrumado, para você ver a diferença em números e não só na aparência.",
+            "Quer saber a nota do seu site agora? A análise grátis faz o mesmo teste em uns 30 segundos."
+          ],
+          "link": { "texto": "Fazer a análise grátis", "href": "/#analise" }
+        },
+        {
+          "titulo": "Funciona no seu site atual",
+          "paragrafos": ["Trabalho com WordPress e com sites em HTML, sem trocar a hospedagem. Quando o site é tão antigo que arrumar sai mais caro do que refazer, eu digo isso antes, e a prévia de um site novo continua grátis."]
+        }
+      ],
+      "perguntas": [
+        { "pergunta": "Preciso trocar a hospedagem?", "resposta": "Não. Eu trabalho na hospedagem que você já usa." },
+        { "pergunta": "Em quanto tempo o site aparece melhor no Google?", "resposta": "A velocidade muda no dia em que o site arrumado vai para o ar. A posição no Google muda aos poucos, em semanas, conforme o Google visita as páginas de novo." },
+        { "pergunta": "Quanto custa a otimização?", "resposta": "Depende do que o site precisa. Eu mando a análise e o valor fechado antes de começar, sem compromisso." }
+      ]
+    },
+    {
+      "slug": "servicos/manutencao-de-sites",
+      "nome": "Manutenção de sites",
+      "titulo": "Manutenção Mensal de Sites para Empresas | Vitrine Estúdio",
+      "descricao": "Manutenção mensal do site da sua empresa: eu confiro a velocidade, troco textos e fotos quando você pedir e corrijo o que piorar, para o site não parar no tempo.",
+      "rotulo": "Serviço",
+      "h1": "Manutenção mensal de sites",
+      "intro": "Site parado no tempo perde cliente aos poucos: um preço velho, uma foto que quebrou, uma página que ficou lenta. Na manutenção, todo mês eu confiro e arrumo isso para você.",
+      "secoes": [
+        {
+          "titulo": "O que eu faço todo mês",
+          "lista": [
+            "Confiro a velocidade do site no celular e corrijo o que piorar.",
+            "Troco os textos, preços e fotos que você pedir.",
+            "Vejo no Google Search Console se alguma página saiu do Google ou deu erro.",
+            "Confiro se o botão de WhatsApp e o formulário continuam funcionando."
+          ]
+        },
+        {
+          "titulo": "Para quem é",
+          "paragrafos": ["Para quem não quer pensar no site: muda o cardápio, entra um serviço novo, chega uma foto melhor, e você só me manda pelo WhatsApp. Também dá para editar sozinho no painel do site, se preferir."]
+        }
+      ],
+      "perguntas": [
+        { "pergunta": "Preciso ter feito o site com a Vitrine?", "resposta": "Não. Faço manutenção em sites WordPress e HTML feitos por outras pessoas também." },
+        { "pergunta": "Como fica o valor?", "resposta": "O valor e as condições ficam combinados por escrito antes de começar. Pergunte no pedido." }
+      ]
+    },
+    {
+      "slug": "servicos/site-para-estetica-automotiva",
+      "nome": "Site para estética automotiva",
+      "titulo": "Site para Estética Automotiva | Vitrine Estúdio",
+      "descricao": "Site para estética automotiva e lava-car: serviços com o que cada um inclui, fotos de antes e depois e orçamento pelo WhatsApp. Veja um site real no ar.",
+      "rotulo": "Por ramo",
+      "h1": "Site para estética automotiva",
+      "intro": "Quem procura polimento, vitrificação ou higienização quer ver o resultado antes de levar o carro. Um bom site mostra o seu trabalho de perto e leva o cliente direto para o WhatsApp.",
+      "secoes": [
+        {
+          "titulo": "O que o site de uma estética precisa ter",
+          "lista": [
+            "Cada serviço com o que ele inclui, para o cliente não ter que perguntar tudo no WhatsApp.",
+            "Fotos de antes e depois, que vendem mais do que qualquer texto.",
+            "Fotos reais da oficina, para o cliente saber onde está deixando o carro.",
+            "Bairro, mapa e horário de hoje à vista.",
+            "Botão de orçamento que abre o WhatsApp com a mensagem pronta."
+          ]
+        },
+        {
+          "titulo": "Um site real: Macedo's Auto Detail",
+          "paragrafos": ["A Macedo's, de Caxias do Sul, tem a vitrine dos 12 serviços, o antes e depois do farol, as fotos da oficina e o pedido de orçamento direto no WhatsApp. O site não tem custo de hospedagem para o dono."],
+          "link": { "texto": "Abrir o site da Macedo's", "href": "https://macedos-auto-detail.pages.dev" }
+        },
+        {
+          "titulo": "Site e Perfil do Google, juntos",
+          "paragrafos": ["Quem procura \"estética automotiva perto de mim\" vê primeiro o mapa do Google. Ligar o site ao Perfil da Empresa no Google, com fotos e avaliações, ajuda a sua oficina a aparecer nessa busca."]
+        }
+      ],
+      "perguntas": [
+        { "pergunta": "Atende lava-car e martelinho de ouro também?", "resposta": "Sim. Qualquer serviço automotivo que precise mostrar o trabalho e receber orçamento pelo WhatsApp." }
+      ]
+    }
+  ],
+  "blog": {
+    "titulo": "Dicas para o site da sua empresa | Vitrine Estúdio",
+    "descricao": "Dicas diretas para donos de empresa: por que o site não aparece no Google, se vale ter site ou só Instagram e por que o site demora no celular.",
+    "h1": "Dicas para o site da sua empresa",
+    "intro": "Respostas diretas para as dúvidas que mais aparecem antes de alguém pedir um site."
+  },
+  "artigos": [
+    {
+      "slug": "blog/por-que-meu-site-nao-aparece-no-google",
+      "titulo": "Por que meu site não aparece no Google? 7 motivos | Vitrine Estúdio",
+      "descricao": "Seu site não aparece no Google? Veja os 7 motivos mais comuns, como conferir cada um de graça e o que fazer para a sua empresa ser encontrada.",
+      "h1": "Por que meu site não aparece no Google?",
+      "data": "2026-11-28",
+      "resumo": "Os 7 motivos mais comuns e como conferir cada um de graça.",
+      "intro": "Você digita o nome da empresa e o site não vem. Quase sempre o motivo é um destes sete, e quase todos dá para conferir sozinho, de graça.",
+      "secoes": [
+        {
+          "titulo": "1. O site é novo",
+          "paragrafos": ["O Google não vê um site no dia em que ele vai para o ar. Ele precisa descobrir o endereço, visitar as páginas e só então decide mostrar. Isso leva de alguns dias a algumas semanas. Para conferir, busque site:suaempresa.com.br no Google: se não vier nada, ele ainda não guardou nenhuma página."]
+        },
+        {
+          "titulo": "2. O Google não sabe que o site existe",
+          "paragrafos": ["O jeito de avisar é o Google Search Console, uma ferramenta grátis do próprio Google. Nele você prova que o site é seu, envia o mapa do site (um arquivo que lista todas as páginas) e pede para o Google olhar a página inicial. Ele também mostra quais buscas já trouxeram gente para o site."]
+        },
+        {
+          "titulo": "3. O site está bloqueado sem querer",
+          "paragrafos": ["Alguns sistemas, como o WordPress, têm uma opção que pede para o Google não mostrar o site. Ela costuma ficar ligada enquanto o site é montado, e às vezes ninguém desliga. No WordPress, ela fica em Configurações, Leitura: \"Evitar que mecanismos de busca indexem este site\" precisa estar desmarcado."]
+        },
+        {
+          "titulo": "4. O título não tem as palavras que o cliente digita",
+          "paragrafos": ["O título da aba é o texto que o Google mais usa para entender a página. \"Bem-vindo\" ou só o nome da empresa não dizem o que você faz. Um título como \"Estética Automotiva em Caxias do Sul | Nome da Empresa\" responde a quem procura pelo serviço, e não só a quem já conhece o nome."]
+        },
+        {
+          "titulo": "5. O site é lento no celular",
+          "paragrafos": ["O Google mede a página no celular e leva em conta a experiência de quem abre. Um site que demora para abrir perde visitas e perde posição. O teste grátis do Google, o PageSpeed, dá uma nota de 0 a 100. Abaixo de 50 no celular, vale arrumar."],
+          "link": { "texto": "Medir o seu site agora", "href": "/#analise" }
+        },
+        {
+          "titulo": "6. Nenhum outro site fala de você",
+          "paragrafos": ["Para o Google, um link de outro site é como uma indicação. Comece pelos fáceis: o link no Instagram, no Perfil da Empresa no Google, no Facebook, no LinkedIn, em associações do seu ramo e nos sites de parceiros e fornecedores."]
+        },
+        {
+          "titulo": "7. Falta o Perfil da Empresa no Google",
+          "paragrafos": ["Para buscas com cidade ou \"perto de mim\", o Google mostra primeiro o mapa, e o mapa vem do Perfil da Empresa (o antigo Google Meu Negócio). É grátis: cadastre a empresa, ponha fotos, horário, o link do site e peça avaliações aos clientes."]
+        }
+      ],
+      "fim": "Se quiser, eu confiro o seu site e mando o que está travando, junto com uma prévia de como ele pode ficar."
+    },
+    {
+      "slug": "blog/site-ou-so-instagram",
+      "titulo": "Minha empresa precisa de site ou só Instagram basta? | Vitrine Estúdio",
+      "descricao": "Instagram ou site para a sua empresa? Veja o que cada um faz bem, o que o Instagram não resolve e por que os dois juntos vendem mais.",
+      "h1": "Minha empresa precisa de site ou só Instagram basta?",
+      "data": "2026-11-28",
+      "resumo": "O que cada um faz bem e por que os dois juntos vendem mais.",
+      "intro": "O Instagram é ótimo para mostrar o trabalho e conversar com quem já segue você. O problema é quem ainda não conhece a sua empresa.",
+      "secoes": [
+        {
+          "titulo": "O que o Instagram faz bem",
+          "paragrafos": ["Mostrar o dia a dia, fotos de trabalhos, novidades e promoções para quem já segue você. Para manter clientes por perto, é difícil de bater."]
+        },
+        {
+          "titulo": "O que o Instagram não resolve",
+          "lista": [
+            "Quem procura o seu serviço no Google raramente cai num perfil de Instagram. O Google mostra sites e o mapa.",
+            "As informações se perdem no meio dos posts: preço, horário e endereço ficam difíceis de achar.",
+            "O alcance depende do algoritmo, e a conta pode ser bloqueada ou invadida. O site é seu."
+          ]
+        },
+        {
+          "titulo": "O que o site faz que o Instagram não faz",
+          "paragrafos": ["O site junta tudo num link só: o que você faz, quanto custa ou como pedir orçamento, onde fica, o horário e o botão de WhatsApp. Ele aparece para quem busca o serviço no Google e passa confiança para quem vai contratar pela primeira vez."]
+        },
+        {
+          "titulo": "O melhor é ter os dois",
+          "paragrafos": ["O Instagram atrai e mantém o cliente por perto; o site responde as dúvidas e fecha o contato. Ponha o link do site na bio e no Perfil da Empresa no Google. E se você ainda não tem site, a prévia pode sair do que já está no seu Instagram."]
+        }
+      ],
+      "fim": "Me mande o seu Instagram: eu monto uma prévia do site com as suas fotos e serviços, de graça."
+    },
+    {
+      "slug": "blog/site-lento-no-celular",
+      "titulo": "Site lento no celular: 5 causas e como resolver | Vitrine Estúdio",
+      "descricao": "Seu site demora para abrir no celular? Veja as 5 causas mais comuns de site lento, como medir de graça no teste do Google e o que fazer.",
+      "h1": "Site lento no celular: 5 causas e como resolver",
+      "data": "2026-11-28",
+      "resumo": "As 5 causas mais comuns e como medir de graça.",
+      "intro": "Num estudo do Google de 2016, 53% das visitas pelo celular eram abandonadas quando a página levava mais de 3 segundos para abrir. Estas são as causas que mais pesam nos sites de empresas.",
+      "secoes": [
+        {
+          "titulo": "1. Fotos pesadas",
+          "paragrafos": ["É a causa número um. Uma foto tirada no celular tem vários megas; no site, ela precisa ter poucas centenas de kilobytes, no tamanho certo da tela e num formato moderno como WebP. Só isso costuma cortar boa parte do peso da página."]
+        },
+        {
+          "titulo": "2. Plugins e extras demais",
+          "paragrafos": ["No WordPress, cada plugin pode carregar seus próprios arquivos em todas as páginas. Chat, pop-up, carrossel e contador de visitas somados deixam o site lento. Vale manter só o que traz cliente."]
+        },
+        {
+          "titulo": "3. Tema pesado",
+          "paragrafos": ["Temas prontos que fazem de tudo carregam código para tudo, inclusive para o que o seu site não usa. Um site feito para a empresa carrega só o que mostra."]
+        },
+        {
+          "titulo": "4. Fontes e scripts de outros sites",
+          "paragrafos": ["Fontes externas, pixel de anúncio, mapa e vídeo incorporado vêm de outros servidores e atrasam a primeira tela. Dá para carregar alguns só quando a pessoa chega até eles."]
+        },
+        {
+          "titulo": "5. Hospedagem fraca",
+          "paragrafos": ["Hospedagem barata e lotada demora para responder antes mesmo de o site começar a abrir. Para sites simples, há hospedagens grátis e muito rápidas, que entregam a página de um servidor perto de quem visita."]
+        },
+        {
+          "titulo": "Como medir o seu site",
+          "paragrafos": ["Use o PageSpeed, o teste grátis do Google, na versão de celular. Ele dá uma nota de 0 a 100 e lista o que mais pesa. Acima de 90 é ótimo; abaixo de 50, o cliente sente."],
+          "link": { "texto": "Fazer a análise grátis", "href": "/#analise" }
+        }
+      ],
+      "fim": "Quer o seu site acima de 90? Eu meço, mostro o que está pesando e mando a prévia do site arrumado."
+    }
+  ]
+}
